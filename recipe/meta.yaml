@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.networking
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 28d81a767f96a107165ccb158c42d05ed2894e7c43f8eded00fef9afc0a4d911
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
